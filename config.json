@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartconnect",
+        "uuid": 1165055,
+        "checksum": "907wxp"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
